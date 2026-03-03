@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>IELTS-Speaking-Masterclass-Pro_P311-311 - SVO Analysis</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #1a1a1a;
+            --accent: #d97757;
+            /* SVO 高亮颜色 */
+            --subj: rgba(248, 215, 218, 0.9);
+            --verb: rgba(212, 237, 218, 0.9);
+            --obj: rgba(210, 217, 238, 0.9);
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: "Inter", -apple-system, system-ui, sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            line-height: 1.8;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* 顶部状态栏 */
+        .header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 15px 0;
+            text-align: center;
+            font-size: 11px;
+            letter-spacing: 1px;
+            color: #888;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            z-index: 100;
+            text-transform: uppercase;
+        }
+
+        .header b { color: var(--accent); margin: 0 5px; }
+
+        .container {
+            max-width: 850px;
+            width: 90%;
+            padding: 120px 0;
+            animation: fadeIn 0.8s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .paragraph-wrap {
+            margin-bottom: 45px;
+            cursor: pointer;
+            padding: 10px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .paragraph-wrap:hover {
+            background: #fafafa;
+        }
+
+        .paragraph {
+            font-size: 19px;
+            color: var(--text);
+            font-weight: 400;
+        }
+
+        .para-trans {
+            max-height: 0;
+            overflow: hidden;
+            color: #666;
+            font-size: 16px;
+            border-left: 3px solid var(--accent);
+            padding-left: 20px;
+            margin-top: 0;
+            opacity: 0;
+            transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease, margin 0.3s ease;
+        }
+
+        .paragraph-wrap.active .para-trans {
+            max-height: 1000px;
+            margin-top: 20px;
+            opacity: 1;
+        }
+
+        /* 标注样式 */
+        .hl { border-radius: 3px; padding: 1px 4px; margin: 0 1px; }
+        .SUBJ { background: var(--subj); }
+        .VERB { background: var(--verb); }
+        .OBJ { background: var(--obj); }
+
+        /* 响应式 */
+        @media (max-width: 600px) {
+            .container { padding: 80px 20px; }
+            .paragraph { font-size: 17px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        FILE: <b>IELTS-Speaking-Masterclass-Pro_P311-311</b> | TOTAL <b>0</b> WORDS
+    </div>
+
+    <div class="container">
+        
+    </div>
+
+    <script>
+        // 点击展开翻译逻辑
+        document.querySelectorAll('.paragraph-wrap').forEach(wrap => {
+            wrap.addEventListener('click', () => {
+                wrap.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>

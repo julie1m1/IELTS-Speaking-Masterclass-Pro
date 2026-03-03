@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>雅思口语大师课 - 学习索引</title>
+    <style>
+        :root {
+            --primary: #d97757;
+            --bg: #f8f9fa;
+            --card-bg: #ffffff;
+            --text: #2d3436;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            font-weight: 700;
+            letter-spacing: -1px;
+            color: var(--text);
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #636e72;
+            font-size: 0.9rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            width: 100%;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 25px 15px;
+            border-radius: 12px;
+            text-align: center;
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 600;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            border: 1px solid rgba(0,0,0,0.05);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 20px rgba(217, 119, 87, 0.1);
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .card span {
+            font-size: 0.8rem;
+            color: #b2bec3;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .card .part-num {
+            font-size: 1.4rem;
+        }
+
+        @media (max-width: 480px) {
+            .grid { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>IELTS Speaking Masterclass</h1>
+        <p>SVO Analysis & Translation Index (Part 1 - 32)</p>
+    </header>
+
+    <div class="grid" id="linkGrid">
+        </div>
+
+    <script>
+        const grid = document.getElementById('linkGrid');
+        const totalParts = 32;
+        const fileNameBase = "IELTS-Speaking-Masterclass-Pro_part";
+
+        for (let i = 1; i <= totalParts; i++) {
+            const card = document.createElement('a');
+            card.className = 'card';
+            // 注意：这里路径指向 out 文件夹
+            card.href = `./out/${fileNameBase}${i}.html`;
+            
+            card.innerHTML = `
+                <span>Chapter</span>
+                <div class="part-num">${i}</div>
+            `;
+            grid.appendChild(card);
+        }
+    </script>
+
+</body>
+</html>
